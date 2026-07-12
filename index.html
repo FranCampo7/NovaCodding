@@ -1,0 +1,827 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!-- =====================
+       SEO & Meta
+  ===================== -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Nova Codding — Agencia de desarrollo web profesional para PyMEs en Argentina. Sitios modernos, rápidos y que venden. Entrega llave en mano desde Córdoba a todo el país.">
+  <meta name="keywords" content="desarrollo web Córdoba, agencia web Argentina, tiendas online PyMEs, diseño web profesional, React, e-commerce Argentina">
+  <meta name="author" content="Nova Codding">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Nova Codding — Desarrollo Web Profesional para PyMEs">
+  <meta property="og:description" content="Sitios modernos, rápidos y que venden. Entrega llave en mano en Córdoba y todo el país.">
+  <meta property="og:image" content="img/og-image.jpg">
+  <meta property="og:url" content="https://novacodding.com">
+  <meta property="og:site_name" content="Nova Codding">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Nova Codding — Desarrollo Web para PyMEs">
+  <meta name="twitter:description" content="Sitios modernos, rápidos y que venden. Córdoba y todo el país.">
+
+  <link rel="canonical" href="https://novacodding.com">
+  <title>Nova Codding | Desarrollo Web Profesional para PyMEs en Argentina</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <!-- EmailJS (opcional, descomentar cuando configures) -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+</head>
+
+<body>
+
+  <!-- ==============================
+       NAVBAR
+  ============================== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+
+      <!-- Logo -->
+      <a href="#" class="nav-logo">
+      <img src="img/logo.svg" alt="Nova Codding" style="height: 50px;">
+      </a>
+
+      <!-- Links -->
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#paquetes">Paquetes</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#proceso">Proceso</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+
+      <!-- CTA Desktop -->
+      <div class="nav-cta">
+        <a href="https://wa.me/5493571530261?text=Hola%2C%20me%20interesa%20solicitar%20un%20presupuesto%20para%20mi%20sitio%20web." 
+           class="btn btn-primary" target="_blank" rel="noopener">
+          Solicitar Presupuesto
+        </a>
+      </div>
+
+      <!-- Hamburguesa Mobile -->
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+    </div>
+  </nav>
+
+  <!-- ==============================
+       HERO
+  ============================== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-grid"></div>
+
+    <div class="container">
+      <div class="hero-content">
+
+        <div class="hero-badge">
+          <span class="hero-badge-dot"></span>
+          Agencia Digital · Córdoba, Argentina
+        </div>
+
+        <h1 class="hero-title">
+          Desarrollo Web Profesional<br>
+          para <span class="highlight">PyMEs que<br>quieren crecer</span>
+        </h1>
+
+        <p class="hero-subtitle">
+          Sitios modernos, rápidos y que venden. Entrega llave en mano en Córdoba y todo el país. 
+          Desde la primera línea de código hasta el lanzamiento.
+        </p>
+
+        <div class="hero-ctas">
+          <a href="#paquetes" class="btn btn-primary">Ver Paquetes →</a>
+          <a href="https://wa.me/5493571530261?text=Hola%2C%20quiero%20hablar%20sobre%20mi%20proyecto%20web." 
+             class="btn btn-whatsapp" target="_blank" rel="noopener">
+            💬 Hablar por WhatsApp
+          </a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <div class="hero-stat-number" data-count="5" data-suffix="+">0+</div>
+            <div class="hero-stat-label">Proyectos entregados</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-number" data-count="100" data-suffix="%">0%</div>
+            <div class="hero-stat-label">Clientes satisfechos</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-number" data-count="30" data-suffix=" días">0 días</div>
+            <div class="hero-stat-label">Tiempo maximo de entrega</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="hero-scroll">Scroll</div>
+  </section>
+
+  <!-- ==============================
+       SOBRE NOSOTROS
+  ============================== -->
+  <section class="about section" id="nosotros">
+    <div class="container">
+      <div class="about-grid">
+
+        <!-- Visual Card -->
+        <div class="about-visual slide-left">
+          <div class="about-card-main">
+            <div class="about-avatar-group">
+              <div class="about-avatar">👨‍💻</div>
+              <div class="about-avatar">🎨</div>
+            </div>
+            <div class="about-card-text">El equipo detrás de Nova Codding</div>
+            <div class="about-card-sub">Desarrolladores & diseñadores especializados en PyMEs argentinas</div>
+            <div class="about-metrics">
+              <div class="about-metric">
+                <div class="about-metric-val">3+</div>
+                <div class="about-metric-label">Años de experiencia</div>
+              </div>
+              <div class="about-metric">
+                <div class="about-metric-val">5+</div>
+                <div class="about-metric-label">Proyectos en vivo</div>
+              </div>
+              <div class="about-metric">
+                <div class="about-metric-val">24hs</div>
+                <div class="about-metric-label">Tiempo de respuesta</div>
+              </div>
+              <div class="about-metric">
+                <div class="about-metric-val">100%</div>
+                <div class="about-metric-label">Proyectos entregados</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contenido -->
+        <div class="about-content">
+          <span class="section-label fade-in">Sobre nosotros</span>
+          <h2 class="section-title fade-in delay-1">
+            Una agencia hecha para<br><span class="gold">el negocio argentino</span>
+          </h2>
+          <p class="about-text fade-in delay-2">
+            Nova Codding es una agencia de desarrollo web especializada en crear soluciones digitales 
+            completas para pequeñas y medianas empresas en Argentina. Sabemos lo que necesita una PyME 
+            para competir en digital: resultados reales, sin vueltas y a precio justo.
+          </p>
+          <p class="about-text fade-in delay-3">
+            Trabajamos con un sistema de paquetes claro y transparente. Vos elegís lo que necesitás, 
+            nosotros lo entregamos en tiempo y forma. Sin sorpresas, sin intermediarios.
+          </p>
+
+          <div class="about-pillars">
+            <div class="about-pillar fade-in delay-1">
+              <div class="about-pillar-icon">🎯</div>
+              <div>
+                <div class="about-pillar-title">Diseño de alto impacto</div>
+                <div class="about-pillar-text">Interfaces que capturan la atención y convierten visitantes en clientes reales.</div>
+              </div>
+            </div>
+            <div class="about-pillar fade-in delay-2">
+              <div class="about-pillar-icon">⚙️</div>
+              <div>
+                <div class="about-pillar-title">Código limpio y escalable</div>
+                <div class="about-pillar-text">Sitios rápidos, seguros y preparados para crecer con tu negocio.</div>
+              </div>
+            </div>
+            <div class="about-pillar fade-in delay-3">
+              <div class="about-pillar-icon">🚀</div>
+              <div>
+                <div class="about-pillar-title">Entrega llave en mano</div>
+                <div class="about-pillar-text">Desde el diseño hasta el hosting. Te lo entregamos funcionando, vos solo te ocupás de tu negocio.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==============================
+       PAQUETES / SERVICIOS
+  ============================== -->
+  <section class="paquetes section" id="paquetes">
+    <div class="container">
+
+      <div class="paquetes-intro">
+        <span class="section-label fade-in">Servicios</span>
+        <h2 class="section-title fade-in delay-1">Paquetes pensados<br>para <span class="gold">cada etapa</span></h2>
+        <p class="section-subtitle fade-in delay-2">Precios fijos, sin sorpresas. Elegís el que más se adapta a tu negocio y te entregamos todo funcionando.</p>
+      </div>
+
+      <div class="paquetes-grid">
+
+        <!-- PAQUETE BASE -->
+        <div class="paquete-card fade-in delay-1">
+          <div class="paquete-icon">🌐</div>
+          <div class="paquete-name">Paquete Base</div>
+          <div class="paquete-desc">Ideal para negocios que necesitan presencia online profesional y confiable.</div>
+          <div class="paquete-price">
+            <div class="paquete-price-usd" data-usd="150">USD <span>$</span>150</div>
+          </div>
+          <div class="paquete-price-ars">≈ $180.000 ARS</div>
+
+          <div class="paquete-includes">
+            <h4>Incluye</h4>
+            <div class="paquete-feature"><span class="feat-check">✦</span>Sitio institucional hasta 5 secciones</div>
+            <div class="paquete-feature"><span class="feat-check">✦</span>Diseño personalizado y responsive</div>
+            <div class="paquete-feature"><span class="feat-check">✦</span>Formulario de contacto (EmailJS)</div>
+            <div class="paquete-feature"><span class="feat-check">✦</span>Botón de WhatsApp integrado</div>
+            <div class="paquete-feature"><span class="feat-check">✦</span>SEO básico + meta tags</div>
+            <div class="paquete-feature"><span class="feat-check">✦</span>Animaciones y efectos modernos</div>
+            <div class="paquete-feature"><span class="feat-check">✦</span>Deploy en Netlify incluido</div>
+          </div>
+
+          <div class="paquete-divider"></div>
+
+          <div class="paquete-excludes">
+            <h4>No incluye</h4>
+            <div class="paquete-feature excluded"><span class="feat-x">—</span>Carrito de compras</div>
+            <div class="paquete-feature excluded"><span class="feat-x">—</span>Panel de administración</div>
+            <div class="paquete-feature excluded"><span class="feat-x">—</span>Pasarela de pagos</div>
+          </div>
+
+          <a href="https://wa.me/5493571530261?text=Hola%2C%20me%20interesa%20el%20Paquete%20Base%20para%20mi%20negocio."
+             class="btn btn-ghost paquete-cta" target="_blank" rel="noopener">
+            Elegir Paquete Base
+          </a>
+        </div>
+
+        <!-- PAQUETE ESTÁNDAR (featured) -->
+        <div class="paquete-card featured fade-in delay-2">
+          <div class="paquete-icon">🛒</div>
+          <div class="paquete-name">Paquete Estándar</div>
+          <div class="paquete-desc">Para negocios que quieren vender online con un catálogo profesional.</div>
+          <div class="paquete-price">
+            <div class="paquete-price-usd" data-usd="350">USD <span>$</span>350</div>
+          </div>
+          <div class="paquete-price-ars">≈ $420.000 ARS</div>
+
+          <div class="paquete-includes">
+            <h4>Incluye</h4>
+            <div class="paquete-feature"><span class="feat-check">✦</span>Todo lo del Paquete Base</div>
+            <div class="paquete-feature"><span class="feat-check">✦</span>Catálogo de productos con filtros</div>
+            <div class="paquete-feature"><span class="feat-check">✦</span>Carrito de compras lateral</div>
+            <div class="paquete-feature"><span class="feat-check">✦</span>Checkout con EmailJS (pedido al email)</div>
+            <div class="paquete-feature"><span class="feat-check">✦</span>Combos y descuentos dinámicos</div>
+            <div class="paquete-feature"><span class="feat-check">✦</span>Búsqueda y paginación de productos</div>
+            <div class="paquete-feature"><span class="feat-check">✦</span>Deploy + dominio primer año</div>
+          </div>
+
+          <div class="paquete-divider"></div>
+
+          <div class="paquete-excludes">
+            <h4>No incluye</h4>
+            <div class="paquete-feature excluded"><span class="feat-x">—</span>Panel admin para gestionar productos</div>
+            <div class="paquete-feature excluded"><span class="feat-x">—</span>Pagos integrados (MercadoPago)</div>
+          </div>
+
+          <a href="https://wa.me/5493571530261?text=Hola%2C%20me%20interesa%20el%20Paquete%20Est%C3%A1ndar%20para%20mi%20tienda%20online."
+             class="btn btn-primary paquete-cta" target="_blank" rel="noopener">
+            Elegir Paquete Estándar
+          </a>
+        </div>
+
+        <!-- PAQUETE PREMIUM -->
+        <div class="paquete-card fade-in delay-3">
+          <div class="paquete-icon">⚡</div>
+          <div class="paquete-name">Paquete Premium</div>
+          <div class="paquete-desc">E-commerce completo con panel admin, base de datos y pagos integrados.</div>
+          <div class="paquete-price">
+            <div class="paquete-price-usd" data-usd="700">USD <span>$</span>700+</div>
+          </div>
+          <div class="paquete-price-ars">≈ $840.000+ ARS</div>
+
+          <div class="paquete-includes">
+            <h4>Incluye</h4>
+            <div class="paquete-feature"><span class="feat-check">✦</span>Todo lo del Paquete Estándar</div>
+            <div class="paquete-feature"><span class="feat-check">✦</span>Panel admin completo (React + Node)</div>
+            <div class="paquete-feature"><span class="feat-check">✦</span>Base de datos PostgreSQL</div>
+            <div class="paquete-feature"><span class="feat-check">✦</span>MercadoPago integrado</div>
+            <div class="paquete-feature"><span class="feat-check">✦</span>Login de clientes y gestión de pedidos</div>
+            <div class="paquete-feature"><span class="feat-check">✦</span>Gestión de inventario en tiempo real</div>
+            <div class="paquete-feature"><span class="feat-check">✦</span>Deploy completo + servidor incluido</div>
+          </div>
+
+          <div class="paquete-divider"></div>
+
+          <div class="paquete-excludes">
+            <h4>Precio final según alcance</h4>
+            <div class="paquete-feature excluded"><span class="feat-x">—</span>Funcionalidades extra a cotizar</div>
+          </div>
+
+          <a href="https://wa.me/5493571530261?text=Hola%2C%20me%20interesa%20el%20Paquete%20Premium%20con%20e-commerce%20completo."
+             class="btn btn-ghost paquete-cta" target="_blank" rel="noopener">
+            Elegir Paquete Premium
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==============================
+       EXTRAS Y BUNDLES
+  ============================== -->
+  <section class="extras section" id="extras">
+    <div class="container">
+
+      <div class="extras-intro">
+        <span class="section-label fade-in">Add-ons</span>
+        <h2 class="section-title fade-in delay-1">Servicios adicionales &<br><span class="gold">Bundles recomendados</span></h2>
+        <p class="section-subtitle fade-in delay-2">Potenciá tu sitio con servicios extras o ahorrate con nuestros bundles armados especialmente para PyMEs.</p>
+      </div>
+
+      <!-- Extras Grid -->
+      <div class="extras-grid">
+        <div class="extra-card fade-in delay-1">
+          <div class="extra-icon">🔍</div>
+          <div class="extra-name">SEO Avanzado</div>
+          <div class="extra-desc">Auditoría completa, optimización on-page y configuración en Google Search Console.</div>
+          <div class="extra-price">USD $80</div>
+        </div>
+        <div class="extra-card fade-in delay-2">
+          <div class="extra-icon">💳</div>
+          <div class="extra-name">MercadoPago</div>
+          <div class="extra-desc">Integración completa de pasarela de pago con notificaciones automáticas.</div>
+          <div class="extra-price">USD $120</div>
+        </div>
+        <div class="extra-card fade-in delay-3">
+          <div class="extra-icon">📊</div>
+          <div class="extra-name">Analytics Setup</div>
+          <div class="extra-desc">Configuración de Google Analytics 4 + dashboard personalizado de métricas.</div>
+          <div class="extra-price">USD $50</div>
+        </div>
+        <div class="extra-card fade-in delay-4">
+          <div class="extra-icon">🛡️</div>
+          <div class="extra-name">Mantenimiento Mensual</div>
+          <div class="extra-desc">Actualizaciones, backups, soporte técnico y monitoreo del sitio.</div>
+          <div class="extra-price">USD $40-80/mes</div>
+        </div>
+        <div class="extra-card fade-in delay-1">
+          <div class="extra-icon">🌍</div>
+          <div class="extra-name">Dominio + Hosting</div>
+          <div class="extra-desc">Registramos tu dominio y configuramos el hosting profesional en Hostinger.</div>
+          <div class="extra-price">USD $60/año</div>
+        </div>
+        <div class="extra-card fade-in delay-2">
+          <div class="extra-icon">📱</div>
+          <div class="extra-name">PWA Móvil</div>
+          <div class="extra-desc">Convertimos tu sitio en una Progressive Web App instalable en el celular.</div>
+          <div class="extra-price">USD $90</div>
+        </div>
+        <div class="extra-card fade-in delay-3">
+          <div class="extra-icon">✉️</div>
+          <div class="extra-name">Email Marketing Setup</div>
+          <div class="extra-desc">Configuración de Mailchimp, formulario de suscripción y primer campaña.</div>
+          <div class="extra-price">USD $70</div>
+        </div>
+        <div class="extra-card fade-in delay-4">
+          <div class="extra-icon">🗺️</div>
+          <div class="extra-name">Google My Business</div>
+          <div class="extra-desc">Alta y optimización completa en Google My Business para negocios locales.</div>
+          <div class="extra-price">USD $40/mes</div>
+        </div>
+      </div>
+
+      <!-- Bundles -->
+      <h3 class="bundles-title fade-in">Bundles recomendados</h3>
+      <div class="bundles-grid">
+        <div class="bundle-card fade-in delay-1">
+          <div class="bundle-badge">🔥 Ideal para empezar</div>
+          <div class="bundle-name">Bundle Presencia Digital</div>
+          <div class="bundle-desc">Todo lo que necesitás para tener presencia online profesional desde el día uno.</div>
+          <div class="bundle-price">USD $230</div>
+          <div class="bundle-includes">
+            Paquete Base + Dominio & Hosting + Google My Business
+            <br><em style="color: var(--gold);">Ahorrás USD $30 vs. por separado</em>
+          </div>
+        </div>
+        <div class="bundle-card fade-in delay-2">
+          <div class="bundle-badge">⭐ Más elegido</div>
+          <div class="bundle-name">Bundle Tienda Completa</div>
+          <div class="bundle-desc">La solución completa para vender online: tienda, SEO y visibilidad garantizada.</div>
+          <div class="bundle-price">USD $460</div>
+          <div class="bundle-includes">
+            Paquete Estándar + SEO Avanzado + Analytics Setup
+            <br><em style="color: var(--gold);">Ahorrás USD $30 vs. por separado</em>
+          </div>
+        </div>
+        <div class="bundle-card fade-in delay-3">
+          <div class="bundle-badge">💎 Máximo poder</div>
+          <div class="bundle-name">Bundle E-commerce Pro</div>
+          <div class="bundle-desc">E-commerce full stack con pagos, analytics y todo el soporte post-lanzamiento.</div>
+          <div class="bundle-price">USD $890</div>
+          <div class="bundle-includes">
+            Paquete Premium + MercadoPago + SEO + 3 meses mantenimiento
+            <br><em style="color: var(--gold);">Ahorrás USD $50 vs. por separado</em>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==============================
+       PORTFOLIO
+  ============================== -->
+  <section class="portfolio section" id="portfolio">
+    <div class="container">
+
+      <div class="portfolio-intro">
+        <span class="section-label fade-in">Portfolio</span>
+        <h2 class="section-title fade-in delay-1">Proyectos que<br><span class="gold">hablan por nosotros</span></h2>
+        <p class="section-subtitle fade-in delay-2">Cada sitio es una solución pensada para el negocio de nuestros clientes. Diseño + tecnología + resultados.</p>
+      </div>
+
+      <!-- Filters -->
+      <div class="portfolio-filters fade-in">
+        <button class="filter-btn active" data-filter="all">Todos</button>
+        <button class="filter-btn" data-filter="ecommerce">E-commerce</button>
+        <button class="filter-btn" data-filter="premium">Premium</button>
+      </div>
+
+      <!-- Grid -->
+      <div class="portfolio-grid" id="portfolioGrid">
+        
+      </div>
+  </section>
+
+  <!-- ==============================
+       PROCESO DE TRABAJO
+  ============================== -->
+  <section class="proceso section" id="proceso">
+    <div class="container">
+
+      <div class="proceso-intro">
+        <span class="section-label fade-in">Metodología</span>
+        <h2 class="section-title fade-in delay-1">Así trabajamos<br><span class="gold">con cada cliente</span></h2>
+        <p class="section-subtitle fade-in delay-2">Un proceso claro y transparente, de principio a fin. Vos siempre sabés en qué etapa estamos.</p>
+      </div>
+
+      <div class="proceso-grid">
+
+        <div class="proceso-step fade-in delay-1" data-step="01">
+          <div class="proceso-icon">💬</div>
+          <div class="proceso-step-title">Relevamiento</div>
+          <div class="proceso-step-desc">Entendemos tu negocio, objetivos y público. Definimos el paquete ideal y acordamos el alcance del proyecto.</div>
+        </div>
+
+        <div class="proceso-step fade-in delay-2" data-step="02">
+          <div class="proceso-icon">🎨</div>
+          <div class="proceso-step-title">Diseño y propuesta</div>
+          <div class="proceso-step-desc">Creamos la identidad visual, paleta de colores y wireframes. Te mostramos cómo va a verse antes de programar.</div>
+        </div>
+
+        <div class="proceso-step fade-in delay-3" data-step="03">
+          <div class="proceso-icon">⚙️</div>
+          <div class="proceso-step-title">Desarrollo</div>
+          <div class="proceso-step-desc">Programamos tu sitio con las mejores tecnologías. Código limpio, rápido y optimizado desde el primer día.</div>
+        </div>
+
+        <div class="proceso-step fade-in delay-1" data-step="04">
+          <div class="proceso-icon">✅</div>
+          <div class="proceso-step-title">Revisión y ajustes</div>
+          <div class="proceso-step-desc">Te mostramos el sitio en etapa de prueba. Recibimos tu feedback y hacemos todos los ajustes necesarios.</div>
+        </div>
+
+        <div class="proceso-step fade-in delay-2" data-step="05">
+          <div class="proceso-icon">🚀</div>
+          <div class="proceso-step-title">Deploy y lanzamiento</div>
+          <div class="proceso-step-desc">Publicamos tu sitio, configuramos el dominio, hosting y todas las herramientas. ¡Listo para recibir clientes!</div>
+        </div>
+
+        <div class="proceso-step fade-in delay-3" data-step="06">
+          <div class="proceso-icon">🛡️</div>
+          <div class="proceso-step-title">Soporte y mantenimiento</div>
+          <div class="proceso-step-desc">No desaparecemos después de entregar. Estamos disponibles para soporte y ofrecemos planes de mantenimiento mensual.</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==============================
+       POR QUÉ ELEGIRNOS
+  ============================== -->
+  <section class="porque section" id="porque">
+    <div class="container">
+      <div class="porque-grid">
+
+        <!-- Beneficios -->
+        <div>
+          <span class="section-label fade-in">Diferencias</span>
+          <h2 class="section-title fade-in delay-1">Por qué elegir<br><span class="gold">Nova Codding</span></h2>
+          <p class="section-subtitle fade-in delay-2">No somos freelancers que desaparecen. Somos una agencia que se compromete con el crecimiento de tu negocio.</p>
+
+          <div class="porque-benefits">
+            <div class="benefit-item fade-in delay-1">
+              <div class="benefit-icon">⚡</div>
+              <div>
+                <div class="benefit-title">Entrega en tiempo y forma</div>
+                <div class="benefit-text">Cumplimos plazos. Nuestro promedio de entrega es 30 días, sin excusas y sin dilaciones.</div>
+              </div>
+            </div>
+            <div class="benefit-item fade-in delay-2">
+              <div class="benefit-icon">💰</div>
+              <div>
+                <div class="benefit-title">Precios claros y justos</div>
+                <div class="benefit-text">Sin sorpresas ni costos ocultos. El precio que acordamos es el precio que pagás.</div>
+              </div>
+            </div>
+            <div class="benefit-item fade-in delay-3">
+              <div class="benefit-icon">🎯</div>
+              <div>
+                <div class="benefit-title">Especialistas en PyMEs</div>
+                <div class="benefit-text">Entendemos la realidad del negocio argentino y construimos soluciones que funcionen para ese mercado.</div>
+              </div>
+            </div>
+            <div class="benefit-item fade-in delay-4">
+              <div class="benefit-icon">📞</div>
+              <div>
+                <div class="benefit-title">Soporte real post-entrega</div>
+                <div class="benefit-text">Seguimos disponibles después del lanzamiento. Respondemos en menos de 24 horas.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonios -->
+        <div class="testimonials-grid">
+          <span class="section-label fade-in">Testimonios</span>
+
+          <div class="testimonial-card fade-in delay-1">
+            <div class="testimonial-stars">★★★★★</div>
+            <div class="testimonial-text">
+              "Nos hicieron la tienda online de Cafuné en una semana. Quedó hermosa, funciona perfectamente 
+              y ya empezamos a recibir pedidos por la web. Muy profesionales y siempre dispuestos a corregir cualquier detalle."
+            </div>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">🌿</div>
+              <div>
+                <div class="testimonial-name">Equipo Cafuné</div>
+                <div class="testimonial-role">Cafuné Cosmética Natural — Córdoba</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card fade-in delay-2">
+            <div class="testimonial-stars">★★★★★</div>
+            <div class="testimonial-text">
+              "Necesitábamos una plataforma educativa completa y Nova Codding la está desarrollando 
+              exactamente como la imaginábamos. Muy buena comunicación durante todo el proceso."
+            </div>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">📚</div>
+              <div>
+                <div class="testimonial-name">Instituto Unalome</div>
+                <div class="testimonial-role">Instituto Educativo — Río Tercero, Córdoba</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card fade-in delay-3">
+            <div class="testimonial-stars">★★★★★</div>
+            <div class="testimonial-text">
+              "Lo que más valoro es que explican todo de manera simple y cumplen con los tiempos. 
+              Mi sitio quedó mucho mejor de lo que esperaba y a un precio muy razonable."
+            </div>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">💼</div>
+              <div>
+                <div class="testimonial-name">Martín R.</div>
+                <div class="testimonial-role">Emprendedor — Buenos Aires</div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==============================
+       CTA SECCIÓN
+  ============================== -->
+  <section class="cta-section">
+    <div class="container">
+      <span class="section-label" style="justify-content: center;">¿Listo para empezar?</span>
+      <h2 class="section-title fade-in">Tu próximo cliente te está<br><span class="gold">buscando en Google ahora mismo</span></h2>
+      <p class="fade-in delay-1">No dejes que te encuentre en la competencia. Hablemos hoy y en 30 días tenés tu sitio online.</p>
+      <div class="cta-buttons fade-in delay-2">
+        <a href="https://wa.me/5493571530261?text=Hola%2C%20quiero%20arrancar%20con%20mi%20sitio%20web." 
+           class="btn btn-whatsapp" target="_blank" rel="noopener">
+          💬 Escribinos ahora
+        </a>
+        <a href="#paquetes" class="btn btn-outline">Ver paquetes</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==============================
+       CONTACTO
+  ============================== -->
+  <section class="contacto section" id="contacto">
+    <div class="container">
+
+      <div class="contacto-grid">
+
+        <!-- Info de contacto -->
+        <div class="contact-info">
+          <span class="section-label fade-in">Contacto</span>
+          <h2 class="section-title fade-in delay-1">Hablemos de<br><span class="gold">tu proyecto</span></h2>
+          <p class="contact-info-text fade-in delay-2">
+            Contanos qué necesitás y en menos de 24hs te respondemos con una propuesta 
+            adaptada a tu negocio y tu presupuesto.
+          </p>
+
+          <div class="contact-details fade-in delay-2">
+            <div class="contact-detail">
+              <div class="contact-detail-icon">💬</div>
+              <div>
+                <strong>WhatsApp</strong><br>
+                <a href="https://wa.me/5493571530261" target="_blank" rel="noopener">+54 9 3571 530-261</a>
+              </div>
+            </div>
+            <div class="contact-detail">
+              <div class="contact-detail-icon">✉️</div>
+              <div>
+                <strong>Email</strong><br>
+                <a href="mailto:novacodding@gmail.com">novacodding@gmail.com</a>
+              </div>
+            </div>
+            <div class="contact-detail">
+              <div class="contact-detail-icon">📍</div>
+              <div>
+                <strong>Ubicación</strong><br>
+                Córdoba, Argentina · Atendemos a todo el país
+              </div>
+            </div>
+            <div class="contact-detail">
+              <div class="contact-detail-icon">⏰</div>
+              <div>
+                <strong>Horario</strong><br>
+                Lunes a Viernes · 9hs a 18hs
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Formulario -->
+        <div class="contact-form-wrapper fade-in delay-2">
+          <div class="contact-form-title">Envianos tu consulta</div>
+          <div class="contact-form-sub">Respondemos en menos de 24 horas hábiles.</div>
+
+          <form id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="nombre">Nombre *</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+              </div>
+              <div class="form-group">
+                <label for="email">Email *</label>
+                <input type="email" id="email" name="email" placeholder="tu@email.com" required>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="telefono">WhatsApp</label>
+                <input type="tel" id="telefono" name="telefono" placeholder="+54 9 351 ...">
+              </div>
+              <div class="form-group">
+                <label for="servicio">¿Qué necesitás?</label>
+                <select id="servicio" name="servicio">
+                  <option value="">Seleccionar...</option>
+                  <option value="base">Paquete Base</option>
+                  <option value="estandar">Paquete Estándar</option>
+                  <option value="premium">Paquete Premium</option>
+                  <option value="extra">Servicio extra / mantenimiento</option>
+                  <option value="consulta">Consulta general</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="mensaje">Mensaje *</label>
+              <textarea id="mensaje" name="mensaje" placeholder="Contanos brevemente de qué trata tu proyecto, tu rubro y cualquier detalle importante..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-form" id="submitBtn">
+              Enviar consulta →
+            </button>
+            <div id="formStatus"></div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==============================
+       FOOTER
+  ============================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+
+        <!-- Brand -->
+        <div class="footer-brand">
+          <div class="footer-logo">
+          <img src="img/logo.svg" alt="Nova Codding" style="height: 60px;">
+          </div>
+          <p class="footer-tagline">Agencia de desarrollo web especializada en PyMEs argentinas. Sitios modernos, rápidos y que venden.</p>
+          <div class="footer-social">
+            <a href="https://www.instagram.com/novacodding/" target="_blank" class="social-btn" aria-label="Instagram">📸</a>
+            <a href="#" class="social-btn" aria-label="LinkedIn">💼</a>
+            <a href="https://wa.me/5493571530261" target="_blank" class="social-btn" aria-label="WhatsApp" rel="noopener">💬</a>
+          </div>
+        </div>
+
+        <!-- Servicios -->
+        <div>
+          <div class="footer-col-title">Servicios</div>
+          <div class="footer-links">
+            <a href="#paquetes">Paquete Base</a>
+            <a href="#paquetes">Paquete Estándar</a>
+            <a href="#paquetes">Paquete Premium</a>
+            <a href="#extras">Extras & Bundles</a>
+            <a href="#extras">Mantenimiento</a>
+          </div>
+        </div>
+
+        <!-- Empresa -->
+        <div>
+          <div class="footer-col-title">Empresa</div>
+          <div class="footer-links">
+            <a href="#nosotros">Sobre nosotros</a>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#proceso">Proceso de trabajo</a>
+            <a href="#porque">Por qué elegirnos</a>
+          </div>
+        </div>
+
+        <!-- Contacto -->
+        <div>
+          <div class="footer-col-title">Contacto</div>
+          <div class="footer-links">
+            <a href="https://wa.me/5493571530261" target="_blank" rel="noopener">WhatsApp</a>
+            <a href="mailto:novacodding@gmail.com">novacodding@gmail.com</a>
+            <a href="#contacto">Formulario de contacto</a>
+            <a href="#" style="color: var(--text-dim); pointer-events: none;">Córdoba, Argentina</a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-copyright">
+          © <span id="footerYear">2025</span> <span>Nova Codding</span>. Todos los derechos reservados.
+          Hecho con ❤️ en Córdoba, Argentina.
+        </div>
+        <div class="footer-legal">
+          <a href="#">Política de privacidad</a>
+          <a href="#">Términos y condiciones</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==============================
+       WhatsApp Flotante
+  ============================== -->
+  <a href="https://wa.me/5493571530261?text=Hola%2C%20me%20interesa%20hablar%20sobre%20mi%20proyecto%20web%20con%20Nova%20Codding."
+     class="whatsapp-float"
+     target="_blank"
+     rel="noopener"
+     aria-label="Contactar por WhatsApp">
+    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+    </svg>
+  </a>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+  <script src="js/emailjs.js"></script>
+  <script src="js/github-portfolio.js"></script>
+  
+</body>
+</html>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>Página no encontrada | Nova Codding</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    .page-404-wrap {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 40px 24px;
+      background: radial-gradient(ellipse 60% 60% at 50% 50%, rgba(212, 175, 55, 0.06) 0%, transparent 70%);
+    }
+    .err-number {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(6rem, 20vw, 12rem);
+      font-weight: 900;
+      background: linear-gradient(135deg, rgba(212,175,55,0.15), rgba(212,175,55,0.05));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      line-height: 1;
+      letter-spacing: -4px;
+      margin-bottom: 8px;
+    }
+    .err-title {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(1.4rem, 3vw, 2rem);
+      font-weight: 700;
+      margin-bottom: 12px;
+      color: #f5f5f5;
+    }
+    .err-desc {
+      font-size: 1rem;
+      color: #888;
+      margin-bottom: 36px;
+      max-width: 400px;
+      line-height: 1.6;
+    }
+    .err-actions {
+      display: flex;
+      gap: 12px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    .err-logo {
+      position: absolute;
+      top: 24px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: #f5f5f5;
+      text-decoration: none;
+    }
+    .err-logo-icon {
+      width: 32px;
+      height: 32px;
+      background: #d4af37;
+      border-radius: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 16px;
+    }
+    .err-logo span { color: #d4af37; }
+  </style>
+</head>
+<body>
+
+  <a href="index.html" class="err-logo">
+  <img src="img/logo.svg" alt="Nova Codding" style="height: 100px;">
+  </a>
+
+  <div class="page-404-wrap">
+    <div class="err-number">404</div>
+    <h1 class="err-title">Esta página no existe</h1>
+    <p class="err-desc">
+      La página que buscás fue movida, eliminada o nunca existió. 
+      Pero seguimos acá para ayudarte.
+    </p>
+    <div class="err-actions">
+      <a href="index.html" class="btn btn-primary">← Volver al inicio</a>
+      <a href="https://wa.me/5493571530261?text=Hola%2C%20encontré%20un%20error%20en%20el%20sitio." 
+         class="btn btn-ghost" target="_blank" rel="noopener">
+        Reportar problema
+      </a>
+    </div>
+  </div>
+
+</body>
+</html>
